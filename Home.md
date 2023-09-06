@@ -1,1 +1,3 @@
-Bienvenidos a la Wiki de TecnoXpress
+## Bienvenidos a la Wiki de TecnoXpress
+
+En esta sección se encuentran distintas páginas categorizadas según los Sprints y sus respectivas ceremonias.
