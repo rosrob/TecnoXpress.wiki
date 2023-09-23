@@ -24,12 +24,12 @@ Resumen de videollamada 05/09/2023
 	* Quienes somos.
 	* Contacto con formulario.
         * Footer
-        
+* Se comparte recursos Front     
 ***
 
 
 
-* Se comparte recursos Front
+
 
 ***
 
