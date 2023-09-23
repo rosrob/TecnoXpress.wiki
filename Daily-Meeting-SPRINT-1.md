@@ -24,22 +24,25 @@ Resumen de videollamada 05/09/2023
 	* Quienes somos.
 	* Contacto con formulario.
         * Footer
+* Se refuerza realizar git pull.
 * Se comparte recursos Front     
 ***
 
 
 Resumen de videollamada 12/09/2023
 
-* Se refuerza realizar git pull.
+
 * Se charla sobre lo que falta realizar.
-* Se pone en revision el diagrama de clases.
+* Se pone en revision el diagrama de clases enviando la consulta al profesor.
 * Se revisa el footer.
 * Se acuerda detalles del nav.
+* Se define realizar la seccion productos.
 
 ***
-Resumen de videollamada 12/09/2023
+Resumen de videollamada 19/09/2023
 
-* Se define realizar la seccion productos.
-* Se vuelve a revisar el diagrama de clases enviando la consulta al profesor.
+
+* Se vuelve a revisar el diagrama de clases.
 * Se pide modificar la seccion Nosotros.
 * Se comprate recuersos para el back.
+* Se divide realizar las clases en Python.
