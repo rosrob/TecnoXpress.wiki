@@ -28,13 +28,18 @@ Resumen de videollamada 05/09/2023
 ***
 
 
-
-
-
-***
-
 Resumen de videollamada 12/09/2023
 
-* Se acuerdan el mapa de sitio de la web
-* Se refuerza 
+* Se refuerza realizar git pull.
 * Se charla sobre lo que falta realizar.
+* Se pone en revision el diagrama de clases.
+* Se revisa el footer.
+* Se acuerda detalles del nav.
+
+***
+Resumen de videollamada 12/09/2023
+
+* Se define realizar la seccion productos.
+* Se vuelve a revisar el diagrama de clases enviando la consulta al profesor.
+* Se pide modificar la seccion Nosotros.
+* Se comprate recuersos para el back.
