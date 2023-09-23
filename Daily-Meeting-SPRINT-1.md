@@ -19,5 +19,6 @@ Resumen de videollamada 05/09/2023
 * Comenzaremos a establecer el Product Backlog.
 * Establecimos las habilidades de cada uno para definir los equipos de trabajo y tareas de cada integrante. 
 * Se acordó la paleta de colores que se va a utilizar en la web.
+* Se comparte recursos Front
 
 
